@@ -26,9 +26,12 @@ section { padding:96px 0 0 }
 @keyframes write { 0% { stroke-dashoffset:1; opacity:0 } 1% { opacity:1 } 100% { stroke-dashoffset:0; opacity:1 } }
 .notch.buzz { animation:buzz .5s .7s 2 }
 @keyframes buzz { 0%,100% { transform:none } 15%,55% { transform:translateX(-6px) } 35%,75% { transform:translateX(6px) } }
-.message { display:flex; align-items:center; gap:18px; padding:0 30px; text-align:left; color:#fff; font-size:18px; line-height:1.4 }
-.message i { flex:none; width:60px; height:60px; border-radius:50%; background:linear-gradient(135deg,#4db3ff,#9e7aff); display:grid; place-items:center; font:700 27px/1 -apple-system,BlinkMacSystemFont,sans-serif }
-.message b { font-size:19px } .message span { display:block; color:#d2d2d8; text-wrap:balance }
+.message { --w:530; --h:148; display:flex; align-items:center; gap:22px; padding:0 30px 2px; text-align:left; color:#fff; font-size:16.5px; line-height:1.35 }
+.who { position:relative; flex:none } .who img:first-child { width:84px; height:84px; border-radius:50%; box-shadow:0 0 0 3px #fff } .who img + img { position:absolute; right:-7px; bottom:-5px; width:34px; height:34px; padding:1px; background:#fff; border-radius:10px; box-shadow:0 2px 6px #12173a59 }
+.say { flex:1 } .say p { display:flex; justify-content:space-between; align-items:baseline; font-size:15px } .say b { font-weight:650 } .say time { font-size:14px; color:#dfe6ff }
+.say strong { display:block; margin:3px 0 4px; font-size:26px; line-height:1.15; letter-spacing:-.025em } .say span { display:block; color:#eef2ff; text-wrap:balance }
+.message.on .who { animation:pop .6s .22s cubic-bezier(.3,1.5,.5,1) both } .message.on .say { animation:slide .45s .3s ease-out both }
+@keyframes pop { from { transform:scale(.4); opacity:0 } } @keyframes slide { from { transform:translateY(12px); opacity:0 } }
 
 /* The light on the edge of the glass */
 .notch:after { content:""; position:absolute; inset:0; border-radius:inherit; pointer-events:none; box-shadow:inset 0 0 0 1px #ffffff40,inset 0 -1px 1px #ffffff80,inset 0 -18px 30px -18px #ffffff40 }
@@ -128,13 +131,16 @@ footer .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:10px 26px }
   .hero { min-height:0 } .hills { height:190px } .get { margin-bottom:64px }
   .dock { display:grid; grid-template-columns:repeat(8,1fr); gap:6px; padding:8px; margin-bottom:16px } .dock button { width:37px; height:37px; border-radius:10px } .dock svg { width:20px; height:20px } .dock .hold { margin:0 }
   .wide { display:flex; flex-direction:column-reverse } .wide .text { padding:14px 22px 24px }
-  .message { padding:0 20px; gap:14px; font-size:15.5px; line-height:1.35 } .message b { font-size:17px } .message i { width:48px; height:48px; font-size:22px }
   .w7,.w5 { grid-column:span 12 } .feature .pic { height:auto; min-height:150px; margin-bottom:18px } .feature .text { padding:0 22px 24px }
   .more { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:22px 24px }
   .qa { grid-template-columns:1fr } .help { min-height:260px; padding:28px 24px 96px } .comet { left:auto; right:8px; translate:none; bottom:20px; transform:scale(.6); transform-origin:100% 100% } .help svg { height:84px }
   details p { padding-right:24px } .end { margin-top:80px; padding-top:60px } .dawn { height:250px } .dawn i { width:180px; height:180px; margin-left:-90px } .dawn svg { height:140px }
   .dev { gap:10px; padding:11px } .dev img { width:56px; height:56px } .dev p { margin-right:0; font-size:14px } .dev b { font-size:17px } .night .dev a { padding:11px 15px; font-size:15px }
   .steps { grid-template-columns:1fr } .privacy { grid-template-columns:1fr; padding:34px 26px; gap:30px }
+}
+@media (max-width:640px) {
+  .message { --w:610; --h:200; gap:15px; padding:0 18px 2px 16px; font-size:14px } .who img:first-child { width:66px; height:66px } .who img + img { width:27px; height:27px; border-radius:8px }
+  .say p { font-size:13px } .say time { font-size:12.5px } .say strong { font-size:21px; margin:2px 0 }
 }
 @media (max-width:360px) { .dev { flex-wrap:wrap; width:100% } .dev p { flex:1 1 0; margin:0 } .night .dev a { flex:1 1 100%; justify-content:center } .night nav { gap:8px } .night nav a { padding:11px 14px 11px 12px; font-size:15px } }
 @media (hover:none) and (pointer:coarse) { .phone { display:block } .mac, .soon .mac.wait { display:none } }
