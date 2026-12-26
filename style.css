@@ -58,6 +58,8 @@ h1 { font-size:clamp(40px,6.6vw,76px); font-weight:800; letter-spacing:-.04em; m
 .button:hover { background:#ff8f75 } .button:active { transform:scale(.97) }
 .get { margin:26px 0 74px } .get p { margin-top:12px; font-size:15px; color:#2b3158 } .end .get { margin-bottom:0 }
 .phone { display:none }
+/* .soon on <html> shows "Coming soon" in place of the downloads. scripts/release.sh removes it. */
+.wait { display:none } .soon .ready { display:none !important } .soon .wait { display:inline } .soon .button.wait { display:inline-block; background:#fff; cursor:default; transform:none }
 
 /* Features: every picture hangs from the top edge, like on the Mac */
 .features { display:grid; grid-template-columns:repeat(12,1fr); gap:20px; margin-top:44px }
@@ -114,5 +116,5 @@ footer .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:10px 26px }
   .more { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:22px 24px }
   .steps { grid-template-columns:1fr } .privacy { grid-template-columns:1fr; padding:34px 26px; gap:30px }
 }
-@media (hover:none) and (pointer:coarse) { .phone { display:block } .mac { display:none } }
+@media (hover:none) and (pointer:coarse) { .phone { display:block } .mac, .soon .mac.wait { display:none } }
 @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto } *,*:before,*:after { animation:none!important; transition:none!important } .hold { display:none!important } }
