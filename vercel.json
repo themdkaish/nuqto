@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/download/Nuqto.zip",
+      "destination": "https://github.com/themdkaish/nuqto/releases/latest/download/Nuqto.zip",
+      "permanent": false
+    }
+  ]
+}
