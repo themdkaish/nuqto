@@ -93,16 +93,30 @@ h1 { font-size:clamp(40px,6.6vw,76px); font-weight:800; letter-spacing:-.04em; m
 .privacy p { margin-top:16px; color:#c9cfee } .privacy ul { padding:0; list-style:none; display:grid; gap:16px } .privacy li { border-top:1px solid #ffffff26; padding-top:14px; color:#c9cfee } .privacy li b { color:#fff; display:block }
 .privacy a { color:var(--mint) }
 
-.faq { margin-top:34px; max-width:760px } details { border-top:1.5px solid var(--line) } details:last-child { border-bottom:1.5px solid var(--line) }
-summary { cursor:pointer; padding:18px 0; font-weight:650; font-size:18px; list-style:none; display:flex; justify-content:space-between; gap:20px } summary::-webkit-details-marker { display:none }
-summary:after { content:"+"; font-weight:400; font-size:24px; line-height:1 } details[open] summary:after { content:"–" }
-details p { padding:0 40px 20px 0; color:var(--soft) }
+/* Questions, with Comet's card beside them */
+.qa { display:grid; grid-template-columns:360px 1fr; gap:20px }
+.help { position:relative; min-height:560px; padding:36px 34px; border-radius:28px; background:#dbe0ff; overflow:hidden } .help p { margin:14px 0 20px; color:#2b3158 }
+.help svg { position:absolute; inset:auto 0 0; width:100%; height:130px }
+.comet { position:absolute; bottom:44px; left:50%; translate:-50%; width:124px; height:256px; overflow:hidden } .comet img { max-width:none; margin:-20px 0 0 -200px }
+.faq { display:grid; gap:10px } details { background:#fff; border:1.5px solid var(--line); border-radius:20px; transition:border-color .15s } details:hover,details[open] { border-color:#9fb0f5 }
+summary { cursor:pointer; padding:14px 16px 14px 24px; font-weight:650; font-size:18px; line-height:1.35; list-style:none; display:flex; align-items:center; justify-content:space-between; gap:20px; border-radius:20px } summary::-webkit-details-marker { display:none }
+summary:after { content:""; flex:none; width:32px; height:32px; border-radius:50%; background:linear-gradient(var(--ink) 0 0) center/12px 2px no-repeat,linear-gradient(var(--ink) 0 0) center/2px 12px no-repeat,#e9eeff; transition:rotate .2s,background-color .2s } details[open] summary:after { rotate:45deg; background-color:var(--coral) }
+details p { padding:0 64px 22px 24px; color:var(--soft) }
 
-.end { text-align:center; padding-top:110px } .end img { width:104px; margin:0 auto 20px }
+/* The end: the sun of the icon rises, and the footer is the ground */
+.end { margin-top:110px; padding-top:90px; text-align:center; background:linear-gradient(var(--paper),#cfe4ff 38%,#ffe6cf 82%) } .end h2 { font-size:clamp(36px,5.6vw,64px); font-weight:800; letter-spacing:-.035em }
+.dawn { position:relative; height:330px; margin-top:20px; clip-path:inset(-140px 0 0) } .dawn svg { position:absolute; inset:auto 0 -1px; width:100%; height:190px }
+.dawn i { position:absolute; left:50%; top:44px; width:240px; height:240px; margin-left:-120px; border-radius:50%; background:linear-gradient(#ff9672,#ff6547); box-shadow:0 0 90px #ff967280 }
+@supports (animation-timeline:view()) { .dawn i { animation:sunrise linear both; animation-timeline:view(); animation-range:entry 10% entry 100% } }
+@keyframes sunrise { from { transform:translateY(200px) } to { transform:none } }
 footer { margin-top:90px; border-top:1.5px solid var(--line); padding:28px 0 44px; font-size:14px; color:var(--soft) }
 footer .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:10px 26px } footer p { flex:1 1 100% }
+.night { margin:0; border:0; background:#3b469f; color:#d5dcff; padding:20px 0 40px } .night .wrap { flex-direction:column; gap:26px; text-align:center }
+.night nav { display:flex; justify-content:center; gap:12px } .night :focus-visible { outline-color:#fff; border-radius:99px }
+.night a { display:flex; align-items:center; gap:10px; padding:12px 22px 12px 18px; border-radius:99px; background:#ffffff1c; box-shadow:inset 0 0 0 1px #ffffff38; color:#fff; font-size:16px; font-weight:600; text-decoration:none; white-space:nowrap; transition:transform .25s cubic-bezier(.3,1.5,.5,1),background .15s,color .15s }
+.night a:hover { transform:translateY(-4px); background:#fff; color:var(--ink) } .night a:active { transform:none }
+.night svg { flex:none; width:21px; height:21px; fill:none; stroke:currentColor; stroke-width:1.9; stroke-linecap:round; stroke-linejoin:round }
 .contact { display:inline-block; border:1.5px solid var(--ink); color:var(--ink); border-radius:99px; padding:10px 22px; font-size:16px; font-weight:650; text-decoration:none; transition:background .15s,color .15s } .contact:hover { background:var(--ink); color:#fff }
-.ask { display:flex; flex-wrap:wrap; align-items:center; gap:12px 20px; margin-top:30px; color:var(--soft) }
 
 .doc { width:min(720px,100% - 40px); margin:0 auto; padding:56px 0 20px } .doc h1 { font-size:clamp(34px,5vw,50px); margin:26px 0 8px } .doc h2 { font-size:24px; margin-top:42px } .doc p,.doc ul { margin-top:12px; color:#2b3158 } .doc ul { padding-left:22px } .doc li { margin-top:6px }
 
@@ -114,6 +128,9 @@ footer .wrap { display:flex; flex-wrap:wrap; align-items:center; gap:10px 26px }
   .message { padding:0 20px; gap:14px; font-size:15.5px; line-height:1.35 } .message b { font-size:17px } .message i { width:48px; height:48px; font-size:22px }
   .w7,.w5 { grid-column:span 12 } .feature .pic { height:auto; min-height:150px; margin-bottom:18px } .feature .text { padding:0 22px 24px }
   .more { grid-template-columns:repeat(auto-fit,minmax(150px,1fr)); gap:22px 24px }
+  .qa { grid-template-columns:1fr } .help { min-height:260px; padding:28px 24px 96px } .comet { left:auto; right:8px; translate:none; bottom:20px; transform:scale(.6); transform-origin:100% 100% } .help svg { height:84px }
+  details p { padding-right:24px } .end { margin-top:80px; padding-top:60px } .dawn { height:250px } .dawn i { width:180px; height:180px; margin-left:-90px } .dawn svg { height:140px }
+  .night nav { gap:8px } .night a { flex-direction:column; gap:6px; width:104px; padding:13px 6px 11px; border-radius:20px; font-size:14px }
   .steps { grid-template-columns:1fr } .privacy { grid-template-columns:1fr; padding:34px 26px; gap:30px }
 }
 @media (hover:none) and (pointer:coarse) { .phone { display:block } .mac, .soon .mac.wait { display:none } }
