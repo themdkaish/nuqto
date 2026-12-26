@@ -1,0 +1,25 @@
+<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
+    <channel>
+        <title>Nuqto</title>
+        <sparkle:bundleIdentifier>app.nuqto</sparkle:bundleIdentifier>
+        <item>
+            <title>0.4.0</title>
+            <pubDate>Sun, 27 Dec 2026 02:12:30 +0530</pubDate>
+            <link>https://nuqto.vercel.app</link>
+            <sparkle:version>4</sparkle:version>
+            <sparkle:shortVersionString>0.4.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
+            <description sparkle:format="markdown"><![CDATA[- A new icon
+- New versions arrive in the notch, one click to install
+- A short notice before your first YouTube video
+]]></description>
+            <enclosure url="https://nuqto.vercel.app/download/Nuqto-0.4.0.zip" length="2341983" type="application/octet-stream" sparkle:edSignature="e+3nSOyabuAanewT/14ahonAKTU93bSIOf4WXN7UsoaGcbR7zyofVRb8qfpV4zCJ/8WLzagyHNKGD3OrHCPFAw=="></enclosure>
+        </item>
+    </channel>
+</rss><!-- sparkle-signatures:
+edSignature: 0eYNYJC1u/oWeN+fLrVnQhMiy53VKWl5KCSSpYTRFPjZksnoVUh/Dq6fc9KG7HOog8yOLJVvMlLGk4y3xcl/DA==
+length: 1404
+-->
