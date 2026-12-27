@@ -58,7 +58,7 @@ section { padding:96px 0 0 }
 h1 { font-size:clamp(40px,6.6vw,76px); font-weight:800; letter-spacing:-.04em; max-width:13em; margin:20px auto 0 }
 .lead { max-width:33em; margin:16px auto 0; font-size:20px; color:#2b3158; text-wrap:pretty }
 .button { display:inline-block; background:var(--coral); color:var(--ink); font-weight:700; font-size:18px; text-decoration:none; padding:15px 30px; border-radius:99px; transition:background .15s,transform .15s }
-.button:hover { background:#ff8f75 } .button:active { transform:scale(.97) }
+.button:hover { background:#ff8f75 } .button.alt { background:#fff } .button.alt:hover { background:#ffe9e2 } .get .ready.button { margin:0 4px 8px } .button:active { transform:scale(.97) }
 .get { margin:26px 0 74px } .get p { margin-top:12px; font-size:15px; color:#2b3158 } .end .get { margin-bottom:0 }
 .phone { display:none }
 /* .soon on <html> shows "Coming soon" in place of the downloads. scripts/release.sh removes it. */
