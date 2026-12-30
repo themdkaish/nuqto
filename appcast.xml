@@ -7,15 +7,19 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
         <title>Nuqto</title>
         <sparkle:bundleIdentifier>app.nuqto</sparkle:bundleIdentifier>
         <item>
-            <title>0.5.0</title>
-            <pubDate>Sun, 27 Dec 2026 13:01:10 +0530</pubDate>
+            <title>0.6.0</title>
+            <pubDate>Wed, 30 Dec 2026 12:29:48 +0530</pubDate>
             <link>https://nuqto.vercel.app</link>
-            <sparkle:version>5</sparkle:version>
-            <sparkle:shortVersionString>0.5.0</sparkle:shortVersionString>
+            <sparkle:version>6</sparkle:version>
+            <sparkle:shortVersionString>0.6.0</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <description sparkle:format="markdown"><![CDATA[- Works on Intel Macs too. This is experimental, so please tell me how it goes
+            <description sparkle:format="markdown"><![CDATA[- See your song's real cover, and click it to open Spotify or Apple Music
+- Your notifications stay in the new bell tab until you remove them
+- Notifications on all your screens, or only the one you choose
+- Meetings on a clear timeline
+- A fresh look for every tab
 ]]></description>
-            <enclosure url="https://nuqto.vercel.app/download/Nuqto-0.5.0.zip" length="3456604" type="application/octet-stream" sparkle:edSignature="S6K8jk2KKyE/IjqvVZrddaPpxFBrKUmWtjKxN/aKt+TdnwtNJtHGmwY9LNX22xPq7RtnvmnR+RgpnIdaKNOLAA=="/>
+            <enclosure url="https://nuqto.vercel.app/download/Nuqto-0.6.0.zip" length="3746678" type="application/octet-stream" sparkle:edSignature="CTiGwRuEp6xCVdYGYTzXSVWoupxggQUv7AE/6t0t0bKbQ1aJBPrdj+T4ObSPJrtprv1hLcA9tisTZJ+GTgb6Cw=="/>
         </item>
         <item>
             <title>0.4.0</title>
@@ -34,6 +38,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </channel>
 </rss>
 <!-- sparkle-signatures:
-edSignature: v+E2g2VKwi70mh1/wqVRqiOPsOMRXtCr++b8OpOrBFfHelHAGhbvKE8vQWpt7kFL2tm/VtnqHZosl2BXWpHxDA==
-length: 2173
+edSignature: GbGtn89jAADBo01SPIOXkNPH+5EvSJg/X+wjCj69KGCqWZtdUn0dEMFN47ypfLpJgFLUyfdrf+IwWDP0Lf5vCA==
+length: 2360
 -->
